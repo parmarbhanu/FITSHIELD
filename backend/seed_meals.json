@@ -1,0 +1,729 @@
+[
+  {
+    "name": "Paneer Tikka",
+    "calories": 320,
+    "protein_g": 24,
+    "carbs_g": 12,
+    "fat_g": 18,
+    "tags": [
+      "vegetarian",
+      "high-protein"
+    ],
+    "days_ago": 12,
+    "hour": 9,
+    "minute": 0
+  },
+  {
+    "name": "Dal Makhani",
+    "calories": 280,
+    "protein_g": 11,
+    "carbs_g": 30,
+    "fat_g": 12,
+    "tags": [
+      "vegetarian"
+    ],
+    "days_ago": 13,
+    "hour": 19,
+    "minute": 15
+  },
+  {
+    "name": "Grilled Chicken Breast",
+    "calories": 250,
+    "protein_g": 40,
+    "carbs_g": 0,
+    "fat_g": 8,
+    "tags": [
+      "non-vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 4,
+    "hour": 13,
+    "minute": 0
+  },
+  {
+    "name": "Chicken Tikka",
+    "calories": 300,
+    "protein_g": 32,
+    "carbs_g": 6,
+    "fat_g": 14,
+    "tags": [
+      "non-vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 12,
+    "hour": 17,
+    "minute": 0
+  },
+  {
+    "name": "Rajma Chawal",
+    "calories": 420,
+    "protein_g": 16,
+    "carbs_g": 68,
+    "fat_g": 8,
+    "tags": [
+      "vegetarian"
+    ],
+    "days_ago": 11,
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "name": "Vegetable Pulao",
+    "calories": 380,
+    "protein_g": 8,
+    "carbs_g": 62,
+    "fat_g": 10,
+    "tags": [
+      "vegetarian"
+    ],
+    "days_ago": 0,
+    "hour": 9,
+    "minute": 15
+  },
+  {
+    "name": "Masala Dosa",
+    "calories": 350,
+    "protein_g": 7,
+    "carbs_g": 52,
+    "fat_g": 12,
+    "tags": [
+      "vegetarian"
+    ],
+    "days_ago": 4,
+    "hour": 17,
+    "minute": 0
+  },
+  {
+    "name": "Idli Sambar",
+    "calories": 220,
+    "protein_g": 8,
+    "carbs_g": 40,
+    "fat_g": 3,
+    "tags": [
+      "vegetarian",
+      "low-carb"
+    ],
+    "days_ago": 10,
+    "hour": 14,
+    "minute": 45
+  },
+  {
+    "name": "Moong Dal Chilla",
+    "calories": 210,
+    "protein_g": 14,
+    "carbs_g": 24,
+    "fat_g": 6,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "high-protein"
+    ],
+    "days_ago": 4,
+    "hour": 16,
+    "minute": 30
+  },
+  {
+    "name": "Greek Yogurt Bowl",
+    "calories": 180,
+    "protein_g": 15,
+    "carbs_g": 18,
+    "fat_g": 5,
+    "tags": [
+      "vegetarian",
+      "high-protein",
+      "snack"
+    ],
+    "days_ago": 0,
+    "hour": 13,
+    "minute": 45
+  },
+  {
+    "name": "Oats Porridge",
+    "calories": 240,
+    "protein_g": 9,
+    "carbs_g": 40,
+    "fat_g": 5,
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "days_ago": 6,
+    "hour": 19,
+    "minute": 15
+  },
+  {
+    "name": "Boiled Eggs (2)",
+    "calories": 140,
+    "protein_g": 12,
+    "carbs_g": 1,
+    "fat_g": 10,
+    "tags": [
+      "non-vegetarian",
+      "high-protein",
+      "low-carb",
+      "snack"
+    ],
+    "days_ago": 4,
+    "hour": 20,
+    "minute": 0
+  },
+  {
+    "name": "Egg Bhurji",
+    "calories": 260,
+    "protein_g": 18,
+    "carbs_g": 4,
+    "fat_g": 19,
+    "tags": [
+      "non-vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 1,
+    "hour": 21,
+    "minute": 0
+  },
+  {
+    "name": "Chicken Salad",
+    "calories": 310,
+    "protein_g": 30,
+    "carbs_g": 14,
+    "fat_g": 15,
+    "tags": [
+      "non-vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 6,
+    "hour": 20,
+    "minute": 30
+  },
+  {
+    "name": "Tofu Stir Fry",
+    "calories": 290,
+    "protein_g": 18,
+    "carbs_g": 20,
+    "fat_g": 16,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "high-protein"
+    ],
+    "days_ago": 0,
+    "hour": 16,
+    "minute": 0
+  },
+  {
+    "name": "Sprouts Salad",
+    "calories": 150,
+    "protein_g": 10,
+    "carbs_g": 22,
+    "fat_g": 2,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "low-carb",
+      "snack"
+    ],
+    "days_ago": 7,
+    "hour": 9,
+    "minute": 30
+  },
+  {
+    "name": "Quinoa Bowl",
+    "calories": 320,
+    "protein_g": 12,
+    "carbs_g": 48,
+    "fat_g": 9,
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "days_ago": 12,
+    "hour": 20,
+    "minute": 15
+  },
+  {
+    "name": "Palak Paneer",
+    "calories": 300,
+    "protein_g": 15,
+    "carbs_g": 14,
+    "fat_g": 20,
+    "tags": [
+      "vegetarian",
+      "high-protein"
+    ],
+    "days_ago": 13,
+    "hour": 9,
+    "minute": 0
+  },
+  {
+    "name": "Chole Bhature",
+    "calories": 520,
+    "protein_g": 14,
+    "carbs_g": 70,
+    "fat_g": 20,
+    "tags": [
+      "vegetarian"
+    ],
+    "days_ago": 12,
+    "hour": 14,
+    "minute": 30
+  },
+  {
+    "name": "Vegetable Soup",
+    "calories": 120,
+    "protein_g": 4,
+    "carbs_g": 18,
+    "fat_g": 3,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "low-carb",
+      "snack"
+    ],
+    "days_ago": 1,
+    "hour": 14,
+    "minute": 0
+  },
+  {
+    "name": "Grilled Fish",
+    "calories": 260,
+    "protein_g": 36,
+    "carbs_g": 2,
+    "fat_g": 11,
+    "tags": [
+      "non-vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 7,
+    "hour": 19,
+    "minute": 45
+  },
+  {
+    "name": "Mutton Curry",
+    "calories": 450,
+    "protein_g": 28,
+    "carbs_g": 12,
+    "fat_g": 32,
+    "tags": [
+      "non-vegetarian",
+      "high-protein"
+    ],
+    "days_ago": 12,
+    "hour": 20,
+    "minute": 15
+  },
+  {
+    "name": "Chicken Biryani",
+    "calories": 480,
+    "protein_g": 26,
+    "carbs_g": 58,
+    "fat_g": 16,
+    "tags": [
+      "non-vegetarian"
+    ],
+    "days_ago": 6,
+    "hour": 20,
+    "minute": 15
+  },
+  {
+    "name": "Vegetable Biryani",
+    "calories": 430,
+    "protein_g": 9,
+    "carbs_g": 68,
+    "fat_g": 14,
+    "tags": [
+      "vegetarian"
+    ],
+    "days_ago": 12,
+    "hour": 19,
+    "minute": 0
+  },
+  {
+    "name": "Fruit Bowl",
+    "calories": 110,
+    "protein_g": 2,
+    "carbs_g": 26,
+    "fat_g": 1,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "low-carb",
+      "snack"
+    ],
+    "days_ago": 11,
+    "hour": 13,
+    "minute": 15
+  },
+  {
+    "name": "Protein Shake",
+    "calories": 160,
+    "protein_g": 25,
+    "carbs_g": 8,
+    "fat_g": 3,
+    "tags": [
+      "vegetarian",
+      "high-protein",
+      "low-carb",
+      "snack"
+    ],
+    "days_ago": 2,
+    "hour": 16,
+    "minute": 45
+  },
+  {
+    "name": "Peanut Butter Toast",
+    "calories": 240,
+    "protein_g": 9,
+    "carbs_g": 26,
+    "fat_g": 12,
+    "tags": [
+      "vegetarian",
+      "snack"
+    ],
+    "days_ago": 5,
+    "hour": 17,
+    "minute": 15
+  },
+  {
+    "name": "Almonds (handful)",
+    "calories": 170,
+    "protein_g": 6,
+    "carbs_g": 6,
+    "fat_g": 15,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "low-carb",
+      "snack"
+    ],
+    "days_ago": 12,
+    "hour": 20,
+    "minute": 0
+  },
+  {
+    "name": "Roasted Chana",
+    "calories": 180,
+    "protein_g": 10,
+    "carbs_g": 28,
+    "fat_g": 3,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "snack"
+    ],
+    "days_ago": 4,
+    "hour": 8,
+    "minute": 30
+  },
+  {
+    "name": "Banana",
+    "calories": 105,
+    "protein_g": 1,
+    "carbs_g": 27,
+    "fat_g": 0,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "snack"
+    ],
+    "days_ago": 7,
+    "hour": 19,
+    "minute": 0
+  },
+  {
+    "name": "Apple",
+    "calories": 95,
+    "protein_g": 0,
+    "carbs_g": 25,
+    "fat_g": 0,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "snack"
+    ],
+    "days_ago": 4,
+    "hour": 20,
+    "minute": 15
+  },
+  {
+    "name": "Sprouts Chaat",
+    "calories": 160,
+    "protein_g": 9,
+    "carbs_g": 24,
+    "fat_g": 3,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "low-carb",
+      "snack"
+    ],
+    "days_ago": 12,
+    "hour": 16,
+    "minute": 45
+  },
+  {
+    "name": "Paneer Bhurji",
+    "calories": 310,
+    "protein_g": 17,
+    "carbs_g": 8,
+    "fat_g": 22,
+    "tags": [
+      "vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 12,
+    "hour": 16,
+    "minute": 15
+  },
+  {
+    "name": "Chicken Kebab",
+    "calories": 270,
+    "protein_g": 29,
+    "carbs_g": 5,
+    "fat_g": 14,
+    "tags": [
+      "non-vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 5,
+    "hour": 13,
+    "minute": 15
+  },
+  {
+    "name": "Vegetable Sandwich",
+    "calories": 250,
+    "protein_g": 7,
+    "carbs_g": 38,
+    "fat_g": 8,
+    "tags": [
+      "vegetarian"
+    ],
+    "days_ago": 13,
+    "hour": 17,
+    "minute": 30
+  },
+  {
+    "name": "Multigrain Toast",
+    "calories": 180,
+    "protein_g": 6,
+    "carbs_g": 30,
+    "fat_g": 4,
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "days_ago": 13,
+    "hour": 21,
+    "minute": 45
+  },
+  {
+    "name": "Buttermilk",
+    "calories": 60,
+    "protein_g": 3,
+    "carbs_g": 5,
+    "fat_g": 2,
+    "tags": [
+      "vegetarian",
+      "low-carb",
+      "snack"
+    ],
+    "days_ago": 6,
+    "hour": 14,
+    "minute": 15
+  },
+  {
+    "name": "Lassi",
+    "calories": 180,
+    "protein_g": 5,
+    "carbs_g": 24,
+    "fat_g": 6,
+    "tags": [
+      "vegetarian",
+      "snack"
+    ],
+    "days_ago": 10,
+    "hour": 16,
+    "minute": 0
+  },
+  {
+    "name": "Cucumber Salad",
+    "calories": 60,
+    "protein_g": 2,
+    "carbs_g": 10,
+    "fat_g": 1,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "low-carb",
+      "snack"
+    ],
+    "days_ago": 0,
+    "hour": 9,
+    "minute": 15
+  },
+  {
+    "name": "Hummus with Veggies",
+    "calories": 200,
+    "protein_g": 7,
+    "carbs_g": 20,
+    "fat_g": 10,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "snack"
+    ],
+    "days_ago": 12,
+    "hour": 13,
+    "minute": 45
+  },
+  {
+    "name": "Grilled Paneer Salad",
+    "calories": 280,
+    "protein_g": 16,
+    "carbs_g": 12,
+    "fat_g": 18,
+    "tags": [
+      "vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 11,
+    "hour": 9,
+    "minute": 45
+  },
+  {
+    "name": "Chicken Soup",
+    "calories": 150,
+    "protein_g": 18,
+    "carbs_g": 6,
+    "fat_g": 5,
+    "tags": [
+      "non-vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 7,
+    "hour": 16,
+    "minute": 30
+  },
+  {
+    "name": "Vegetable Khichdi",
+    "calories": 300,
+    "protein_g": 10,
+    "carbs_g": 48,
+    "fat_g": 7,
+    "tags": [
+      "vegetarian"
+    ],
+    "days_ago": 10,
+    "hour": 8,
+    "minute": 0
+  },
+  {
+    "name": "Poha",
+    "calories": 250,
+    "protein_g": 5,
+    "carbs_g": 44,
+    "fat_g": 6,
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "days_ago": 12,
+    "hour": 17,
+    "minute": 30
+  },
+  {
+    "name": "Upma",
+    "calories": 230,
+    "protein_g": 6,
+    "carbs_g": 38,
+    "fat_g": 6,
+    "tags": [
+      "vegetarian",
+      "vegan"
+    ],
+    "days_ago": 12,
+    "hour": 20,
+    "minute": 0
+  },
+  {
+    "name": "Besan Chilla",
+    "calories": 220,
+    "protein_g": 12,
+    "carbs_g": 22,
+    "fat_g": 8,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "high-protein"
+    ],
+    "days_ago": 5,
+    "hour": 21,
+    "minute": 15
+  },
+  {
+    "name": "Curd Rice",
+    "calories": 260,
+    "protein_g": 7,
+    "carbs_g": 44,
+    "fat_g": 6,
+    "tags": [
+      "vegetarian",
+      "low-carb"
+    ],
+    "days_ago": 8,
+    "hour": 8,
+    "minute": 30
+  },
+  {
+    "name": "Vegetable Stir Fry",
+    "calories": 190,
+    "protein_g": 5,
+    "carbs_g": 22,
+    "fat_g": 9,
+    "tags": [
+      "vegetarian",
+      "vegan",
+      "low-carb"
+    ],
+    "days_ago": 10,
+    "hour": 13,
+    "minute": 0
+  },
+  {
+    "name": "Tandoori Chicken",
+    "calories": 290,
+    "protein_g": 34,
+    "carbs_g": 4,
+    "fat_g": 14,
+    "tags": [
+      "non-vegetarian",
+      "high-protein",
+      "low-carb"
+    ],
+    "days_ago": 12,
+    "hour": 19,
+    "minute": 15
+  },
+  {
+    "name": "Fish Curry",
+    "calories": 320,
+    "protein_g": 27,
+    "carbs_g": 10,
+    "fat_g": 19,
+    "tags": [
+      "non-vegetarian",
+      "high-protein"
+    ],
+    "days_ago": 2,
+    "hour": 20,
+    "minute": 15
+  }
+]
